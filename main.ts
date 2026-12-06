@@ -935,7 +935,7 @@ function solveWithFrames(cubie: Cubie, incumbent: number[] | null, budget: Budge
 // Total node budget for the whole set. Calibrated against the practice
 // set under a single CPU: table generation plus search must stay well
 // inside the 60 s wall (see README).
-const TOTAL_NODES = 24_000_000;
+const TOTAL_NODES = 21_000_000;
 const PASS_A_NODES = 800_000;
 const MOVE_NAMES = ['U', 'U2', "U'", 'R', 'R2', "R'", 'F', 'F2', "F'", 'D', 'D2', "D'", 'L', 'L2', "L'", 'B', 'B2', "B'"];
 
